@@ -1,13 +1,13 @@
 const colors = [
-  { name: "Parchment", label: "Primary Surface", variable: "--sys2-parchment", hex: "#F5F0E8" },
-  { name: "Warm Gray", label: "Secondary Surface", variable: "--sys2-warm-gray", hex: "#E8E2D6" },
-  { name: "Border", label: "Dividers & Rules", variable: "--sys2-border", hex: "#CFC8B8" },
-  { name: "Mahogany", label: "Deep Accent", variable: "--sys2-mahogany", hex: "#2C3E50" },
-  { name: "Steel", label: "Brand Blue", variable: "--sys2-steel", hex: "#4A7CB5" },
-  { name: "Steel Light", label: "Hover / Links", variable: "--sys2-steel-light", hex: "#6B9ED4" },
-  { name: "Ink", label: "Primary Text", variable: "--sys2-ink", hex: "#1C2130" },
-  { name: "Slate", label: "Secondary Text", variable: "--sys2-slate", hex: "#5A6475" },
-  { name: "Mist", label: "Tertiary Text", variable: "--sys2-mist", hex: "#8A96A8" },
+  { name: "Parchment", label: "Primary Surface", variable: "--color-bg-primary", hex: "#F5F0E8" },
+  { name: "Warm Gray", label: "Secondary Surface", variable: "--color-bg-secondary", hex: "#E8E2D6" },
+  { name: "Border", label: "Dividers & Rules", variable: "--color-border", hex: "#CFC8B8" },
+  { name: "Dark", label: "Deep Accent", variable: "--color-dark", hex: "#2C3E50" },
+  { name: "Steel", label: "Brand Blue", variable: "--color-steel", hex: "#4A7CB5" },
+  { name: "Light Steel", label: "Hover / Links", variable: "--color-light-steel", hex: "#6B9ED4" },
+  { name: "Ink", label: "Primary Text", variable: "--color-text-primary", hex: "#1C2130" },
+  { name: "Slate", label: "Secondary Text", variable: "--color-text-secondary", hex: "#5A6475" },
+  { name: "Mist", label: "Tertiary Text", variable: "--color-text-tertiary", hex: "#8A96A8" },
 ]
 
 function isLightColor(hex: string) {
