@@ -18,8 +18,8 @@ function PrimaryButton({
       onMouseLeave={() => setHovered(false)}
       className="font-sans text-sm font-medium px-6 py-3 transition-colors min-h-[44px]"
       style={{
-        backgroundColor: isHover ? "#152C4A" : "var(--color-navy)",
-        color: "#F5F2EE",
+        backgroundColor: isHover ? "#1F2B38" : "var(--color-navy)",
+        color: "#F5F0E8",
         borderRadius: "2px",
       }}
     >
@@ -44,7 +44,7 @@ function SecondaryButton({
       onMouseLeave={() => setHovered(false)}
       className="font-sans text-sm font-medium px-6 py-3 transition-colors min-h-[44px]"
       style={{
-        backgroundColor: isHover ? "rgba(30, 58, 95, 0.08)" : "transparent",
+        backgroundColor: isHover ? "rgba(44, 62, 80, 0.08)" : "transparent",
         color: "var(--color-navy)",
         border: "1px solid var(--color-navy)",
         borderRadius: "2px",
