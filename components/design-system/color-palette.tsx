@@ -1,13 +1,12 @@
 const colors = [
-  { name: "Parchment", label: "Primary Surface", variable: "--sys2-parchment", hex: "#F5F0E8" },
-  { name: "Warm Gray", label: "Secondary Surface", variable: "--sys2-warm-gray", hex: "#E8E2D6" },
-  { name: "Border", label: "Dividers & Rules", variable: "--sys2-border", hex: "#CFC8B8" },
-  { name: "Mahogany", label: "Deep Accent", variable: "--sys2-mahogany", hex: "#2C3E50" },
-  { name: "Steel", label: "Brand Blue", variable: "--sys2-steel", hex: "#4A7CB5" },
-  { name: "Steel Light", label: "Hover / Links", variable: "--sys2-steel-light", hex: "#6B9ED4" },
-  { name: "Ink", label: "Primary Text", variable: "--sys2-ink", hex: "#1C2130" },
-  { name: "Slate", label: "Secondary Text", variable: "--sys2-slate", hex: "#5A6475" },
-  { name: "Mist", label: "Tertiary Text", variable: "--sys2-mist", hex: "#8A96A8" },
+  { name: "bg-primary", variable: "--color-bg-primary", hex: "#F5F2EE" },
+  { name: "bg-secondary", variable: "--color-bg-secondary", hex: "#EAE6E0" },
+  { name: "dark", variable: "--color-dark", hex: "#1A1714" },
+  { name: "text-primary", variable: "--color-text-primary", hex: "#0F0E0C" },
+  { name: "text-secondary", variable: "--color-text-secondary", hex: "#6B6560" },
+  { name: "navy", variable: "--color-navy", hex: "#1E3A5F" },
+  { name: "steel", variable: "--color-steel", hex: "#4A6FA5" },
+  { name: "accent", variable: "--color-accent", hex: "#5C7A8C" },
 ]
 
 function isLightColor(hex: string) {
@@ -37,7 +36,7 @@ export function ColorPalette() {
               >
                 <span
                   className="font-sans text-[13px] font-medium"
-                  style={{ color: light ? "var(--color-text-primary)" : "#F5F0E8" }}
+                  style={{ color: light ? "var(--color-text-primary)" : "#F5F2EE" }}
                 >
                   {color.hex}
                 </span>
@@ -47,9 +46,6 @@ export function ColorPalette() {
                   {color.name}
                 </span>
                 <span className="font-sans text-[13px]" style={{ color: "var(--color-text-secondary)" }}>
-                  {color.label}
-                </span>
-                <span className="font-sans text-[13px]" style={{ color: "var(--color-text-tertiary)" }}>
                   {color.variable}
                 </span>
               </div>

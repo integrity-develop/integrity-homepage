@@ -4,27 +4,14 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* System 2 raw color tokens */
-  --sys2-parchment: #F5F0E8;
-  --sys2-warm-gray: #E8E2D6;
-  --sys2-border: #CFC8B8;
-  --sys2-mahogany: #2C3E50;
-  --sys2-steel: #4A7CB5;
-  --sys2-steel-light: #6B9ED4;
-  --sys2-ink: #1C2130;
-  --sys2-slate: #5A6475;
-  --sys2-mist: #8A96A8;
-
-  /* Brand color aliases */
-  --color-bg-primary: var(--sys2-parchment);
-  --color-bg-secondary: var(--sys2-warm-gray);
-  --color-dark: var(--sys2-ink);
-  --color-text-primary: var(--sys2-ink);
-  --color-text-secondary: var(--sys2-slate);
-  --color-text-tertiary: var(--sys2-mist);
-  --color-navy: var(--sys2-mahogany);
-  --color-steel: var(--sys2-steel);
-  --color-accent: var(--sys2-steel-light);
+  --color-bg-primary: #F5F2EE;
+  --color-bg-secondary: #EAE6E0;
+  --color-dark: #1A1714;
+  --color-text-primary: #0F0E0C;
+  --color-text-secondary: #6B6560;
+  --color-navy: #1E3A5F;
+  --color-steel: #4A6FA5;
+  --color-accent: #5C7A8C;
 
   --space-1: 4px;
   --space-2: 8px;
@@ -35,25 +22,25 @@
   --space-7: 64px;
   --space-8: 96px;
 
-  --background: var(--sys2-parchment);
-  --foreground: var(--sys2-ink);
-  --card: var(--sys2-warm-gray);
-  --card-foreground: var(--sys2-ink);
-  --popover: var(--sys2-parchment);
-  --popover-foreground: var(--sys2-ink);
-  --primary: var(--sys2-mahogany);
-  --primary-foreground: var(--sys2-parchment);
-  --secondary: var(--sys2-warm-gray);
-  --secondary-foreground: var(--sys2-mahogany);
-  --muted: var(--sys2-warm-gray);
-  --muted-foreground: var(--sys2-slate);
-  --accent: var(--sys2-steel-light);
-  --accent-foreground: var(--sys2-parchment);
+  --background: #F5F2EE;
+  --foreground: #0F0E0C;
+  --card: #EAE6E0;
+  --card-foreground: #0F0E0C;
+  --popover: #F5F2EE;
+  --popover-foreground: #0F0E0C;
+  --primary: #1E3A5F;
+  --primary-foreground: #F5F2EE;
+  --secondary: #EAE6E0;
+  --secondary-foreground: #1E3A5F;
+  --muted: #EAE6E0;
+  --muted-foreground: #6B6560;
+  --accent: #5C7A8C;
+  --accent-foreground: #F5F2EE;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: var(--sys2-border);
-  --input: var(--sys2-border);
-  --ring: var(--sys2-steel);
+  --border: #D6D1CA;
+  --input: #D6D1CA;
+  --ring: #4A6FA5;
   --radius: 2px;
 }
 
