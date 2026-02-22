@@ -4,27 +4,16 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* System 2 raw color tokens */
-  --sys2-parchment: #F5F0E8;
-  --sys2-warm-gray: #E8E2D6;
-  --sys2-border: #CFC8B8;
-  --sys2-mahogany: #2C3E50;
-  --sys2-steel: #4A7CB5;
-  --sys2-steel-light: #6B9ED4;
-  --sys2-ink: #1C2130;
-  --sys2-slate: #5A6475;
-  --sys2-mist: #8A96A8;
-
-  /* Brand color aliases */
-  --color-bg-primary: var(--sys2-parchment);
-  --color-bg-secondary: var(--sys2-warm-gray);
-  --color-dark: var(--sys2-ink);
-  --color-text-primary: var(--sys2-ink);
-  --color-text-secondary: var(--sys2-slate);
-  --color-text-tertiary: var(--sys2-mist);
-  --color-navy: var(--sys2-mahogany);
-  --color-steel: var(--sys2-steel);
-  --color-accent: var(--sys2-steel-light);
+  --color-bg-primary: #F5F0E8;
+  --color-bg-secondary: #E8E2D6;
+  --color-border: #CFC8B8;
+  --color-dark: #2C3E50;
+  --color-text-primary: #1C2130;
+  --color-text-secondary: #5A6475;
+  --color-text-tertiary: #8A96A8;
+  --color-navy: #1E3A5F;
+  --color-steel: #4A7CB5;
+  --color-light-steel: #6B9ED4;
 
   --space-1: 4px;
   --space-2: 8px;
@@ -35,25 +24,25 @@
   --space-7: 64px;
   --space-8: 96px;
 
-  --background: var(--sys2-parchment);
-  --foreground: var(--sys2-ink);
-  --card: var(--sys2-warm-gray);
-  --card-foreground: var(--sys2-ink);
-  --popover: var(--sys2-parchment);
-  --popover-foreground: var(--sys2-ink);
-  --primary: var(--sys2-mahogany);
-  --primary-foreground: var(--sys2-parchment);
-  --secondary: var(--sys2-warm-gray);
-  --secondary-foreground: var(--sys2-mahogany);
-  --muted: var(--sys2-warm-gray);
-  --muted-foreground: var(--sys2-slate);
-  --accent: var(--sys2-steel-light);
-  --accent-foreground: var(--sys2-parchment);
+  --background: #F5F0E8;
+  --foreground: #1C2130;
+  --card: #E8E2D6;
+  --card-foreground: #1C2130;
+  --popover: #F5F0E8;
+  --popover-foreground: #1C2130;
+  --primary: #1E3A5F;
+  --primary-foreground: #F5F0E8;
+  --secondary: #E8E2D6;
+  --secondary-foreground: #1E3A5F;
+  --muted: #E8E2D6;
+  --muted-foreground: #5A6475;
+  --accent: #4A7CB5;
+  --accent-foreground: #F5F0E8;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: var(--sys2-border);
-  --input: var(--sys2-border);
-  --ring: var(--sys2-steel);
+  --border: #CFC8B8;
+  --input: #CFC8B8;
+  --ring: #4A7CB5;
   --radius: 2px;
 }
 
