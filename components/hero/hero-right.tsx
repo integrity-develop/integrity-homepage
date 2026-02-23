@@ -1,7 +1,7 @@
 "use client"
 
 const credentials = [
-  { value: "20", suffix: "+", label: "Years of combined OSP design experience" },
+  { value: "20", suffix: "+", label: "Every lead engineer began in field work before moving to design. No generalists. No recent graduates." },
   { value: "500", suffix: "+", label: "Miles of fiber route designed & delivered" },
   { value: "6", suffix: "", label: "State coverage area across the Southeast" },
   { value: "100", suffix: "%", label: "Projects completed on schedule" },

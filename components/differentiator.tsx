@@ -38,8 +38,8 @@ export function Differentiator() {
 
             {/* Headline */}
             <h2 className="mb-8 font-serif text-[clamp(36px,3.5vw,48px)] font-light leading-[1.12] tracking-tight text-foreground">
-              <span className="block">Engineering that fits</span>
-              <span className="block">the way you build.</span>
+              <span className="block">Senior Engineers. No Layers</span>
+              <span className="block">Between Them and Your Project.</span>
             </h2>
 
             {/* Body paragraphs */}
