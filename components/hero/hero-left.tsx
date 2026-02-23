@@ -27,10 +27,7 @@ export function HeroLeft() {
         style={{ animation: "fadeUp 0.6s ease-out 350ms forwards" }}
       >
         <span className="block font-serif text-[clamp(40px,5.5vw,72px)] font-light leading-[1.05] tracking-tight text-foreground">
-          Infrastructure
-        </span>
-        <span className="block font-serif text-[clamp(40px,5.5vw,72px)] font-light leading-[1.05] tracking-tight text-foreground">
-          built to
+          Infrastructure built to
         </span>
         <span
           className="block font-serif text-[clamp(40px,5.5vw,72px)] italic font-light leading-[1.05] tracking-tight"
@@ -46,8 +43,8 @@ export function HeroLeft() {
         style={{ animation: "fadeUp 0.6s ease-out 500ms forwards" }}
       >
         Precision engineering for fiber, broadband, and wireless network
-        infrastructure. From concept survey to final splice — we design systems
-        that perform for decades.
+        infrastructure. From concept survey to final splice — engineered for
+        permitting, construction, and long-term performance.
       </p>
 
       {/* CTAs */}

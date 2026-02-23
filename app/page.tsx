@@ -3,6 +3,10 @@ import { HeroLeft } from "@/components/hero/hero-left"
 import { HeroRight } from "@/components/hero/hero-right"
 import { MetadataBar } from "@/components/hero/metadata-bar"
 import { Differentiator } from "@/components/differentiator"
+import { Services } from "@/components/sections/services"
+import { Footprint } from "@/components/sections/footprint"
+import { Testimonials } from "@/components/sections/testimonials"
+import { Contact } from "@/components/sections/contact"
 
 export default function Page() {
   return (
@@ -30,6 +34,18 @@ export default function Page() {
 
       {/* Differentiator */}
       <Differentiator />
+
+      {/* Services */}
+      <Services />
+
+      {/* Footprint */}
+      <Footprint />
+
+      {/* Testimonials */}
+      <Testimonials />
+
+      {/* Contact */}
+      <Contact />
     </main>
   )
 }
